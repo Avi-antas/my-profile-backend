@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_shared_multi_sliders",
+  "info": {
+    "displayName": "multi_slider",
+    "icon": "landscape"
+  },
+  "options": {},
+  "attributes": {
+    "slider_tilte": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "slider_image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "navigations",
+  "info": {
+    "singularName": "navigation",
+    "pluralName": "navigations",
+    "displayName": "Navigation"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "navigation_title": {
+      "type": "string"
+    },
+    "isVisible": {
+      "type": "boolean"
+    },
+    "sub_navigations": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::sub-navigation.sub-navigation",
+      "mappedBy": "navigation"
+    }
+  }
+}

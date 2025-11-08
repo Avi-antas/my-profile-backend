@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "sub_navigations",
+  "info": {
+    "singularName": "sub-navigation",
+    "pluralName": "sub-navigations",
+    "displayName": "Sub Navigation"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "sub_nav_title": {
+      "type": "string"
+    },
+    "isVisible": {
+      "type": "boolean"
+    },
+    "navigation": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::navigation.navigation",
+      "inversedBy": "sub_navigations"
+    }
+  }
+}

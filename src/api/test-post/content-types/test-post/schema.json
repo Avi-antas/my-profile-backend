@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "test_posts",
+  "info": {
+    "singularName": "test-post",
+    "pluralName": "test-posts",
+    "displayName": "TestPosts"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "postimage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "posttitle": {
+      "type": "string"
+    },
+    "postdetails": {
+      "type": "richtext"
+    }
+  }
+}
