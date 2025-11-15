@@ -1,0 +1,9 @@
+name = "strapi-cloudflare"
+main = "server.js"
+compatibility_date = "2025-11-08"
+
+[vars]
+NODE_VERSION = "20"
+
+[env.production]
+route = "visionaryavi.in/*"
